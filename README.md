@@ -34,6 +34,7 @@ A food ordering and delivery system for Bahir Dar. This is a **frontend demo** b
 
 1. Download or clone this repository.
 2. Open `index.html` in your browser.
+3. or you can use this link to see how it look like https://chimerical-pastelito-4f00e8.netlify.app
 
 An internet connection is needed for the fonts and food images.
 
